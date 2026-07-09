@@ -62,8 +62,8 @@ class CoreServiceTest {
         assertNotNull(resultado);
         assertEquals(1, resultado.size());
         assertEquals("Plan Amateur - League of Legends", resultado.get(0).getNombre());
-
-        verify(planRepository).findAll();
+        assertEquals(1L, resultado.get(0).getId());
+        verify(planRepository, times(1)).findAll();
     }
 
     @Test
