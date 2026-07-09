@@ -1,0 +1,7 @@
+Explicación del cambio realizado
+
+En el test obtenerPlanes_retornaListaDePlanes() agregué un nuevo assert para comprobar que el ID del plan obtenido sea el esperado (1L). Antes el test solo verificaba la cantidad de planes y el nombre.
+
+También modifiqué el verify utilizando times(1) para verificar que el método findAll() del planRepository sea llamado una sola vez durante la ejecución del test.
+
+Finalmente ejecuté la clase CoreServiceTest y los 4 test se ejecutaron correctamente sin errores.
